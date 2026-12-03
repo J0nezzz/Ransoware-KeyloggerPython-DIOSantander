@@ -1,0 +1,9 @@
+## [03/12 \ 16:21] - Criando ambiente de testes
+- Pasta 'test_files' criada com os arquivos 'senhas.txt' e 'topsecrets.txt' para simular informações do alvo
+- Sendo criado em uma pasta separada para garantir isolamento
+
+## [Date/time] - Encryption script
+- Library used: ___ (e.g. cryptography/Fernet)
+- What it does: walks test_files/, encrypts each file, saves key to ___
+- Ran it — paste terminal output here
+- Result
