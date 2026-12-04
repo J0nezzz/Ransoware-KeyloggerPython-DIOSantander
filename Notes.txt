@@ -1,8 +1,0 @@
-## [03/12 \ 16:21] - Criando ambiente de testes
-- Pasta 'test_files' criada com os arquivos 'senhas.txt' e 'topsecrets.txt' para simular informações do alvo
-- Sendo criado em uma pasta separada para garantir isolamento
-
-## [03/12 \ 22:00] - Criando o script
-- Bibliotecas usadas: cryptography.fernet
-- Parte 1: Funções
-  * 
