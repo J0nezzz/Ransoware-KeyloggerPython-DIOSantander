@@ -59,7 +59,7 @@ with keyboard.Listener(on_press=on_press) as listener:
 ```
 
 
-## [04/12 - 17:08] - Tentando rodar o keylogger
+## [04/12 - 17:00] - Tentando rodar o keylogger
 
 - Instalei a biblioteca `pynput`, já estava instalada e sem erros de importação
 - Executei o script, nenhuma exceção foi lançada
@@ -71,3 +71,8 @@ with keyboard.Listener(on_press=on_press) as listener:
 - [ ] Acentos são registrados como caracteres separados ao invés de compostos
 - [ ] Backspace apenas insere um espaço, não remove o caractere anterior no log
 - [ ] Avaliar tratamento de outras teclas especiais (F1-F12, setas, etc.)
+
+
+## [04/12 - 17:10] - Tornando o keylogger invisivel para o usuário (rodar em segundo plano)
+
+-Apenas rodei o comando `ren .\keylogger.py .\keylogger.pyw`, assim usando a funcionalidade nativa do python com windows para fazer scripts rodarem em segundo plano
