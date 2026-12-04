@@ -1,8 +1,8 @@
-## [03/12 - 16:21] - Criando ambiente de testes e definindo obejtivo
+## [04/12 - 16:25] - Criando ambiente de testes e definindo obejtivo
 - Foi criado em uma pasta separada `Keylogger` para garantir isolamento
 - No alvo, o script vai sempre rodar em segundo plano e registrar toda tecla pressionada em um arquivo .txt
 
-## [03/12 - 22:00] - Criando o script
+## [04/12 - 16:30] - Criando o script
 - Bibliotecas usadas: pynput
 * Definição das teclas ignoradas:
 ```python
@@ -59,7 +59,7 @@ with keyboard.Listener(on_press=on_press) as listener:
 ```
 
 
-## [04/12 - 15:10] - Tentando rodar o keylogger
+## [04/12 - 17:08] - Tentando rodar o keylogger
 
 - Instalei a biblioteca `pynput`, já estava instalada e sem erros de importação
 - Executei o script, nenhuma exceção foi lançada
